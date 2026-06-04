@@ -1,0 +1,29 @@
+### Create An action
+POST http://127.0.0.1:8000/todo/actions/make_actions/
+Content-Type: application/json
+
+{
+    "todo": "welcome3",
+    "discription": "Nothing",
+    "complition": "2026-06-04T15:30:00"
+}
+
+### Get actions
+GET http://127.0.0.1:8000/todo/actions/get_actions/
+Content-Type: application/json
+
+### Update an action
+PATCH http://127.0.0.1:8000/todo/actions/6/update_actions/
+Content-Type: application/json
+
+{
+    "todo": "welcome4",
+    "complition": "2026-06-04T15:30:00"
+}
+
+### Delete actions
+DELETE http://127.0.0.1:8000/todo/actions/2/delete_action/
+
+###
+POST http://127.0.0.1:8000/todo/add/5/1/
+
